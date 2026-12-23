@@ -28,28 +28,7 @@
 
 </div>
 
-> A desktop-based Smart Order Management System built with **C# WinForms
-> (.NET Framework 4.8)** and **Microsoft SQL Server** for a **Year 2
-> Semester 2** university project.
-
-------------------------------------------------------------------------
-
-## 📚 Table of Contents
-
--   [Project Overview](#-project-overview)
--   [Features](#-features)
--   [Technology Stack](#-technology-stack)
--   [System Workflow](#-system-workflow)
--   [Installation & Setup](#-installation--setup)
--   [Database Setup](#-database-setup)
--   [Product Images Setup](#-product-images-setup)
--   [Generate Demo Data](#-generate-demo-data)
--   [Database Connection](#-database-connection)
--   [UI Preview](#-ui-preview)
--   [Contributors](#-contributors)
--   [License](#-license)
-
-------------------------------------------------------------------------
+---
 
 ## About the Project
 
@@ -268,7 +247,7 @@ Or download the project as a ZIP file from GitHub and extract it.
 
 Open `SmartOrderManagementSystem.slnx` in **Visual Studio 2022 / 2026**.
 
-If your project is stored somewhere else, replace this path with the correct location.
+### 3. Restore NuGet Packages
 
 If Visual Studio shows missing package errors on first load:
 - **Method 1 (Recommended):** Right-click the Solution in **Solution Explorer** → **Restore NuGet Packages**.
@@ -397,7 +376,7 @@ Seeded by `SmartOrderManagementSystem/SQL/2-Add_Users&Product_Images.sql`:
 ### 👨‍💻 Hak Phanith
 - Project Testing
 
-------------------------------------------------------------------------
+---
 
 ## License
 
